@@ -21,6 +21,8 @@ The main entry point of the project.
     - Displays a modal dialog to execute the Configuration's installation through the GUI
 
 ```ts
+
+import { ContextInfo } from "gd-sprest-bs";
 import { InstallationRequired } from "dattatable";
 import { App } from "./app";
 import { Configuration } from "./cfg";
@@ -34,10 +36,13 @@ import "./styles.scss";
 const GlobalVariable = {
     Configuration,
     render: (el, context?, sourceUrl?: string) => {
-        // See if the SPFx page context exists
+        // See if the page context exists
         if (context) {
             // Set the context
             setContext(context, sourceUrl);
+
+            // Update the configuration
+            Configuration.setWebUrl(sourceUrl || ContextInfo.webServerRelativeUrl);
         }
 
         // Initialize the application
