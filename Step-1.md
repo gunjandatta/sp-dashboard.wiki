@@ -45,7 +45,7 @@ We will be using [webpack](https://webpack.js.org/) and [babel](https://babeljs.
     * [babel-loader](https://www.npmjs.com/package/babel-loader)
     * [css-loader](https://www.npmjs.com/package/css-loader)
     * [html-loader](https://www.npmjs.com/package/html-loader)
-    * [node-sass](https://www.npmjs.com/package/node-sass)
+    * [sass](https://www.npmjs.com/package/sass)
     * [sass-loader](https://www.npmjs.com/package/sass-loader)
     * [style-loader](https://www.npmjs.com/package/style-loader)
     * [ts-loader](https://www.npmjs.com/package/ts-loader)
