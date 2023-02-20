@@ -19,8 +19,6 @@ This file will create the SharePoint assets listed below.
 - Main List
     - Creates custom fields
     - Updates default view
-- Custom Configuration Methods
-    - addToPage - Method to add a webpart to a classic page.
 
 ```ts
 import { Helper, SPTypes } from "gd-sprest-bs";
@@ -71,29 +69,6 @@ export const Configuration = Helper.SPConfig({
         }
     ]
 });
-
-// Adds the solution to a classic page
-Configuration["addToPage"] = (pageUrl: string) => {
-    // Add a content editor webpart to the page
-    Helper.addContentEditorWebPart(pageUrl, {
-        contentLink: Strings.SolutionUrl,
-        description: Strings.ProjectDescription,
-        frameType: "None",
-        title: Strings.ProjectName
-    }).then(
-        // Success
-        () => {
-            // Load
-            console.log("[" + Strings.ProjectName + "] Successfully added the solution to the page.", pageUrl);
-        },
-
-        // Error
-        ex => {
-            // Load
-            console.log("[" + Strings.ProjectName + "] Error adding the solution to the page.", ex);
-        }
-    );
-}
 ```
 
 ### [[Next Step|Step 6]]
