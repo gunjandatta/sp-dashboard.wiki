@@ -21,7 +21,6 @@ The main entry point of the project.
     - Displays a modal dialog to execute the Configuration's installation through the GUI
 
 ```ts
-
 import { ContextInfo } from "gd-sprest-bs";
 import { InstallationRequired } from "dattatable";
 import { App } from "./app";
