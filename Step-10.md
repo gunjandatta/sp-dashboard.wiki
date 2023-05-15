@@ -23,19 +23,6 @@ var s = document.createElement("script"); s.src = "/sites/dev/siteassets/sp-dash
 
 This will load our library and make the ```SPDashboard``` global variable available.
 
-### Create the List
-
-Create the list and test data.
-
-```
-SPDashboard.Configuration.install();
-```
-_Note - Wait for the list installation to complete, before generating the test data._
-
-_Note - If you are using IE, the 'Promise' library will need to be included. Reference the [webpack configuration](https://gunjandatta.github.io/dev/webpack) documentation for additional details._
-
-![install solution](/gunjandatta/sp-dashboard/wiki/images/installSolution.png)
-
 ## Add WebPart to Page
 
 Create a blank webpart page, edit it and add this webpart to it.
@@ -52,7 +39,7 @@ Save the webpart, wait for the page to refresh and close the page to view the li
 
 ## Uninstall the solution
 
-To uninstall the solution, simply run the following command below. This will remove the SharePoint assets (list for this example).
+To uninstall the solution, simply run the following command below in the browser console. This will remove the SharePoint assets (list for this example).
 
 ```
 WPList.Configuration.uninstall();
