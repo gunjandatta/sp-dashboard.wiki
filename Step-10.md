@@ -8,21 +8,6 @@ Now that we have built the solution, we'll demo it in SharePoint Online. These s
 
 Copy the ```assets\index.html``` & ```sp-dashboard.js``` files to the site assets 'sp-dashboard' sub-folder.
 
-## Install the Solution
-
-### Load the Library
-
-_A new "Installation Required" modal is now available so you no longer have to install a solution manually._
-_Wiki to be updated w/ the latest version and screenshot..._
-
-Press F-12 to access the browser's console. Type the following into the console:
-
-```
-var s = document.createElement("script"); s.src = "/sites/dev/siteassets/sp-dashboard/sp-dashboard.js"; document.head.appendChild(s);
-```
-
-This will load our library and make the ```SPDashboard``` global variable available.
-
 ## Add WebPart to Page
 
 Create a blank webpart page, edit it and add this webpart to it.
