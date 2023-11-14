@@ -13,6 +13,7 @@ We will create a custom file for styling the solution.
 The main entry point of the project.
 
 - Import the styles
+- Load and apply the current theme to the components
 - Render the application if the application element id is found
 - Global Variable
     - Configuration - Used to install/uninstall the solution
@@ -21,7 +22,7 @@ The main entry point of the project.
     - Displays a modal dialog to execute the Configuration's installation through the GUI
 
 ```ts
-import { ContextInfo } from "gd-sprest-bs";
+import { ContextInfo, ThemeManager } from "gd-sprest-bs";
 import { InstallationRequired } from "dattatable";
 import { App } from "./app";
 import { Configuration } from "./cfg";
@@ -48,8 +49,11 @@ const GlobalVariable = {
         DataSource.init().then(
             // Success
             () => {
-                // Create the application
-                new App(el);
+                // Load the current theme and apply it to the components
+                ThemeManager.load(true).then(() => {
+                    // Create the application
+                    new App(el);
+                });
             },
 
             // Error
