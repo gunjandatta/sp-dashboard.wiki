@@ -89,6 +89,19 @@ Update the SPFx package.json build process to include a package option.
 
 ## Update the SPFx Configuration
 
+### spfx/config/config.json
+
+Add the external reference to the main library.
+
+```
+"externals": {
+    "main-lib": {
+        "globalName": "main-lib",
+        "path": "../dist/sp-dashboard.min.js"
+    }
+}
+```
+
 ### spfx/config/package-solution.json
 
 Update the location of the package.

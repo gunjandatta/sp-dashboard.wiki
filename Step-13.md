@@ -6,11 +6,11 @@
 
 ### Reference the Library
 
-We will reference the classic solution's library.
+We will reference the classic solution's main library.
 
 ```
 // Reference the solution
-import "../../../../dist/sp-dashboard.min.js";
+import "main-lib";
 declare var SPDashboard;
 ```
 
