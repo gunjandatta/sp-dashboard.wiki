@@ -23,7 +23,6 @@ The main application class.
 ```ts
 import { Dashboard } from "dattatable";
 import { Components } from "gd-sprest-bs";
-import * as jQuery from "jquery";
 import { DataSource, IListItem } from "./ds";
 import Strings from "./strings";
 
@@ -85,32 +84,22 @@ export class App {
             },
             table: {
                 rows: DataSource.ListItems,
-                dtProps: {
-                    dom: 'rt<"row"<"col-sm-4"l><"col-sm-4"i><"col-sm-4"p>>',
-                    columnDefs: [
+                // Update the default datatables.net properties
+                onRendering: dtProps => {
+                    // Remove the ability to sort and search on the 1st column
+                    dtProps.columnDefs = [
                         {
                             "targets": 0,
                             "orderable": false,
                             "searchable": false
                         }
-                    ],
-                    createdRow: function (row, data, index) {
-                        jQuery('td', row).addClass('align-middle');
-                    },
-                    drawCallback: function (settings) {
-                        let api = new jQuery.fn.dataTable.Api(settings) as any;
-                        jQuery(api.context[0].nTable).removeClass('no-footer');
-                        jQuery(api.context[0].nTable).addClass('tbl-footer');
-                        jQuery(api.context[0].nTable).addClass('table-striped');
-                        jQuery(api.context[0].nTableWrapper).find('.dataTables_info').addClass('text-center');
-                        jQuery(api.context[0].nTableWrapper).find('.dataTables_length').addClass('pt-2');
-                        jQuery(api.context[0].nTableWrapper).find('.dataTables_paginate').addClass('pt-03');
-                    },
-                    headerCallback: function (thead, data, start, end, display) {
-                        jQuery('th', thead).addClass('align-middle');
-                    },
+                    ];
+
                     // Order by the 1st column by default; ascending
-                    order: [[1, "asc"]]
+                    dtProps.order = [[1, "asc"]];
+
+                    // Return the datatables.net properties
+                    return dtProps;
                 },
                 columns: [
                     {
