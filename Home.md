@@ -2,7 +2,7 @@
 
 This demo will give a step-by-step tutorial of creating a basic dashboard solution.
 
-![View Data](images/demo.png)
+![View Data](images/demo.png)https://github.com/gunjandatta/sp-dashboard/wiki/_new
 
 ## Required Tools
 
