@@ -79,10 +79,11 @@ Update the SPFx package.json build process to include a package option.
 ```json
 {
     "scripts": {
-        "build": "gulp bundle",
-        "clean": "gulp clean",
-        "package": "gulp clean && gulp build --ship && gulp bundle --ship && gulp package-solution --ship",
-        "test": "gulp test"
+        "build": "heft test --clean --production && heft package-solution --production",
+        "clean": "heft clean",
+        "eject-webpack": "heft eject-webpack",
+        "package": "npm run clean && heft build --production && heft package-solution --production",
+        "start": "heft start --clean"
     },
 }
 ```
