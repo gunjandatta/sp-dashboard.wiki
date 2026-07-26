@@ -25,10 +25,9 @@ Below are a list of libraries required to render the dashboard solution.
     * [moment](https://momentjs.com/)
 * [datatables.net](https://datatables.net/)
     * [datatables.net-bs5](https://datatables.net/examples/styling/bootstrap5.html)
-    * [jquery](https://jquery.com/)
 
 ```
-npm i --save dattatable gd-sprest-bs moment datatables.net datatables.net-bs5 jquery
+npm i --save dattatable gd-sprest-bs moment datatables.net datatables.net-bs5
 ```
 _The 'i' is for "install"_
 _The '--save' will update the package.json file's "dependencies" property._
