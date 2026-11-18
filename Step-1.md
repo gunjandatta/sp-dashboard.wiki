@@ -23,11 +23,12 @@ Below are a list of libraries required to render the dashboard solution.
 * [dattatable](https://github.com/datta-framework/dattatable)
     * [gd-sprest-bs](https://gunjandatta.github.io/extras/bs)
     * [moment](https://momentjs.com/)
-* [datatables.net](https://datatables.net/)
+* [datatables.net-dt](https://datatables.net/)
     * [datatables.net-bs5](https://datatables.net/examples/styling/bootstrap5.html)
+    * [datatables.net-columncontrol-bs5](https://datatables.net/examples/columncontrol)
 
 ```
-npm i --save dattatable gd-sprest-bs moment datatables.net datatables.net-bs5
+npm i --save dattatable gd-sprest-bs moment datatables.net-dt datatables.net-bs5 datatables.net-columncontrol-bs5
 ```
 _The 'i' is for "install"_
 _The '--save' will update the package.json file's "dependencies" property._
